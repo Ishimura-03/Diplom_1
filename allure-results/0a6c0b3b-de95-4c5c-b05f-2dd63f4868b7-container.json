@@ -1,0 +1,1 @@
+{"uuid": "22ea70d8-afbb-4180-b4af-02d9743bb127", "children": ["e5be3e9b-e871-44b5-86f3-54fc72a898b5"], "befores": [{"name": "mock_bun", "status": "passed", "start": 1796654974016, "stop": 1796654974016}], "afters": [{"name": "mock_bun::<lambda>", "start": 1796654974020}], "start": 1796654974016, "stop": 1796654974020}
