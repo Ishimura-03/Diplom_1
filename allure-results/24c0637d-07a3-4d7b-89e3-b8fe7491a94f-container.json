@@ -1,0 +1,1 @@
+{"uuid": "a8fb3a03-1878-492e-8cd4-aa91bef8565d", "befores": [{"name": "mock_ingredient", "status": "passed", "start": 1796654973949, "stop": 1796654973949}], "afters": [{"name": "mock_ingredient::<lambda>", "start": 1796654973950}], "start": 1796654973948, "stop": 1796654973950}
